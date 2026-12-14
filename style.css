@@ -1,0 +1,17 @@
+body{
+  background-image: url("https://pic.616pic.com/bg_w1180/00/03/26/OS1tTKWZ6u.jpg");
+  color: blue;
+}
+h1{
+  background-color: blue;
+  color: red;
+  text-align: center;
+}
+a:link, a:visited{
+  background-color:red;
+  color:white;
+  text-decoration:none;
+}
+a:hover, a:active{
+  background-color:blue;
+}
